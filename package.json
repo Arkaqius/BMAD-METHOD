@@ -56,7 +56,10 @@
     "version:expansion:set": "node tools/update-expansion-version.js",
     "version:major": "node tools/version-bump.js major",
     "version:minor": "node tools/version-bump.js minor",
-    "version:patch": "node tools/version-bump.js patch"
+    "version:patch": "node tools/version-bump.js patch",
+    "bmad:refresh": "bmad-method install -f -i codex",
+    "bmad:list": "bmad-method list:agents",
+    "bmad:validate": "bmad-method validate"
   },
   "lint-staged": {
     "**/*.{js,cjs,mjs}": [
